@@ -1,0 +1,108 @@
+<resources>
+    <string name="app_name">Campus Events Planner</string>
+    <string name="add_event">Add New Event</string>
+    <string name="event_title">Event Title</string>
+    <string name="event_description">Description</string>
+    <string name="event_date">Date</string>
+    <string name="event_time">Time</string>
+    <string name="event_location">Location</string>
+    <string name="event_category">Category</string>
+    <string name="event_organizer">Organizer</string>
+    <string name="event_tags">Tags</string>
+    <string name="save_event">Save Event</string>
+    <string name="edit_event">Edit Event</string>
+    <string name="delete_event">Delete Event</string>
+    <string name="share_event">Share Event</string>
+    <string name="set_reminder">Set Reminder</string>
+    <string name="search_events">Search events…</string>
+    <string name="filter_events">Filter events</string>
+    <string name="no_events">No events found</string>
+    <string name="all_events">All Events</string>
+    <string name="academic">Academic</string>
+    <string name="sports">Sports</string>
+    <string name="cultural">Cultural</string>
+    <string name="technical">Technical</string>
+    <string name="workshop">Workshop</string>
+    <string name="career">Career</string>
+    <string name="social">Social</string>
+    <string name="ceremony">Ceremony</string>
+    <string name="duration_minutes">%d minutes</string>
+    <string name="organizer_format">Organized by: %s</string>
+    <string name="required_field">This field is required</string>
+    <string name="invalid_date">Please select a future date and time</string>
+    <string name="category">Category</string>
+    <string name="event_image_optional">Event Image (Optional)</string>
+
+    <!-- New strings for fixing the warnings -->
+    <string name="date_label">Date: %s</string>
+    <string name="time_label">Time: %s</string>
+    <string name="duration_label">Duration: %d minutes</string>
+    <string name="location_label">Location: %s</string>
+    <string name="category_label">Category: %s</string>
+    <string name="organizer_label">Organizer: %s</string>
+    <string name="date_button_label">Date: %s</string>
+    <string name="time_button_label">Time: %s</string>
+
+    <!-- Additional strings that might be needed -->
+    <string name="action_share">Share</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_search">Search</string>
+    <string name="action_filter">Filter</string>
+    <string name="action_sync">Sync</string>
+    <string name="action_about">About</string>
+
+    <!-- Filter categories -->
+    <string name="filter_all">All</string>
+    <string name="filter_academic">Academic</string>
+    <string name="filter_sports">Sports</string>
+    <string name="filter_cultural">Cultural</string>
+    <string name="filter_career">Career</string>
+    <string name="filter_workshop">Workshop</string>
+
+    <!-- Dialog messages -->
+    <string name="confirm_delete">Are you sure you want to delete \'%s\'?</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Success messages -->
+    <string name="event_saved_successfully">Event saved successfully!</string>
+    <string name="event_updated_successfully">Event updated successfully!</string>
+    <string name="event_deleted_successfully">Event deleted successfully!</string>
+
+    <!-- Error messages -->
+    <string name="error_loading_events">Error loading events</string>
+    <string name="error_saving_event">Error saving event</string>
+    <string name="error_deleting_event">Error deleting event</string>
+    <string name="error_loading_image">Error loading image</string>
+
+    <!-- Placeholder texts -->
+    <string name="hint_event_title">Enter event title</string>
+    <string name="hint_event_description">Enter event description</string>
+    <string name="hint_event_location">Enter event location</string>
+    <string name="hint_event_organizer">Enter organizer name</string>
+
+    <!-- Button texts -->
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_add_image">Add Image</string>
+    <string name="btn_date_picker">Select Date</string>
+    <string name="btn_time_picker">Select Time</string>
+
+    <!-- Share text components -->
+    <string name="share_event_subject">Check out this event!</string>
+    <string name="share_event_text">🎉 %s\n\n📅 Date: %s\n⏰ Time: %s\n📍 Location: %s\n⏱️ Duration: %d minutes\n🏷️ Category: %s\n\n%s\n\nOrganized by: %s</string>
+
+    <!-- Notification strings -->
+    <string name="notification_channel_name">Event Reminders</string>
+    <string name="notification_channel_description">Notifications for upcoming campus events</string>
+    <string name="upcoming_event_notification">Upcoming Event: %s</string>
+
+    <!-- Sync messages -->
+    <string name="syncing_with_server">Syncing with server…</string>
+    <string name="sync_complete">Sync complete</string>
+    <string name="sync_failed">Sync failed</string>
+
+    <!-- About text -->
+    <string name="about_app">Campus Events Planner helps you organize and manage campus events efficiently.</string>
+</resources>

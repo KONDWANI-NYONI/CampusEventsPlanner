@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="rv_categories" type="id" />
+    <item name="tv_category" type="id" />
+    <item name="action_search" type="id" />
+    <item name="tv_event_duration" type="id" />
+    <item name="action_filter_social" type="id" />
+    <item name="action_filter_ceremony" type="id" />
+    <item name="action_test_endpoints" type="id" />
+</resources>

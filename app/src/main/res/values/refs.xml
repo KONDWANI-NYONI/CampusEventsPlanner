@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <drawable name="chip_selected" />
+    <drawable name="chip_unselected" />
+    <drawable name="ic_event" />
+</resources>

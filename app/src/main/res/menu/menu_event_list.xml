@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_search"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="Search"
+        app:showAsAction="ifRoom|collapseActionView"
+        app:actionViewClass="androidx.appcompat.widget.SearchView" />
+
+    <item
+        android:id="@+id/action_sync"
+        android:icon="@android:drawable/ic_menu_upload"
+        android:title="Sync"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_test_connection"
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:title="Test Connection"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_test_endpoints"
+        android:icon="@android:drawable/ic_menu_manage"
+        android:title="Test Endpoints"
+        app:showAsAction="never" />
+
+    <!-- Filter Menu -->
+    <item
+        android:id="@+id/action_filter_menu"
+        android:title="Filter"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        app:showAsAction="ifRoom">
+        <menu>
+            <item
+                android:id="@+id/action_filter_all"
+                android:title="All Events" />
+            <item
+                android:id="@+id/action_filter_academic"
+                android:title="Academic" />
+            <item
+                android:id="@+id/action_filter_sports"
+                android:title="Sports" />
+            <item
+                android:id="@+id/action_filter_cultural"
+                android:title="Cultural" />
+            <item
+                android:id="@+id/action_filter_technical"
+                android:title="Technical" />
+            <item
+                android:id="@+id/action_filter_workshop"
+                android:title="Workshop" />
+            <item
+                android:id="@+id/action_filter_career"
+                android:title="Career" />
+            <item
+                android:id="@+id/action_filter_social"
+                android:title="Social" />
+            <item
+                android:id="@+id/action_filter_ceremony"
+                android:title="Ceremony" />
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/action_about"
+        android:title="About"
+        app:showAsAction="never" />
+
+</menu>
